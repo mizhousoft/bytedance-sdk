@@ -1,6 +1,5 @@
 package com.mizhousoft.bytedance.miniapp.service.impl;
 
-import com.fasterxml.jackson.core.type.TypeReference;
 import com.mizhousoft.bytedance.common.ByteDanceException;
 import com.mizhousoft.bytedance.miniapp.config.BdMiniAppConfig;
 import com.mizhousoft.bytedance.miniapp.model.BdGenericResponse;
@@ -12,6 +11,7 @@ import com.mizhousoft.commons.json.JSONUtils;
 
 import kong.unirest.core.Unirest;
 import kong.unirest.core.UnirestException;
+import tools.jackson.core.type.TypeReference;
 
 /**
  * 字节跳动小程序服务
